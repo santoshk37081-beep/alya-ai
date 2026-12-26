@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Lia.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#06050E</item>
+        <item name="postSplashScreenTheme">@style/Theme.Lia</item>
+    </style>
+    <style name="Theme.Lia" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#06050E</item>
+    </style>
+</resources>
